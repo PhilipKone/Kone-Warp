@@ -1481,7 +1481,7 @@ export default function KoneWarp() {
                       id="warp-auth-email"
                       name="email"
                       type="email" 
-                      placeholder="name@koneacademy.io" 
+                      placeholder="name@codkon.com" 
                       value={authEmail} 
                       onChange={(e) => setAuthEmail(e.target.value)} 
                       required 
